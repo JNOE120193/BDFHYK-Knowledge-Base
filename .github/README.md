@@ -2,12 +2,15 @@
 
 The BDFHYK Technical Department created this public knowledge base to help people understand how vehicles work and make sense of the evidence they find when something goes wrong. It brings system fundamentals, diagnostic procedures, and technical references together so readers can follow a symptom from the first observation through testing and repair verification.
 
-## Start with the ignition system
+## Browse the technical guides
 
 The first chapter follows the ignition system from the coil and spark plug to the signals that control them. It covers common problems such as misfires, intermittent ignition faults, and engines that crank without starting. If you are learning the system for the first time, begin with the fundamentals. If you are investigating a specific fault, use the index to find the relevant guide, flowchart, or service reference.
 
 - [Browse the Knowledge Base Index](../Knowledge%20Base%20Index.md)
 - [Read the Ignition System Fundamentals](../01%20Ignition%20System/1.1%20Ignition%20System%20Fundamentals.md)
+- [Read the Fuel Delivery and Injection Fundamentals](../02%20Fuel%20Delivery%20and%20Injection/2.1%20Fuel%20Delivery%20and%20Injection%20Fundamentals.md)
+
+The fuel chapter begins with the supply path from the tank to the injector and explains how to interpret fuel pressure and injector commands.
 
 ## What we plan to cover
 

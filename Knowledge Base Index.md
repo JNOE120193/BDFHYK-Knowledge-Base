@@ -18,6 +18,10 @@ Follow the chapters in sequence, from basic operation to vehicle-specific diagno
 - [1.12 Diagnosing Intermittent Ignition Faults](01%20Ignition%20System/1.12%20Diagnosing%20Intermittent%20Ignition%20Faults.md)
 - [1.13 Verifying Ignition Repairs with OBD-II](01%20Ignition%20System/1.13%20Verifying%20Ignition%20Repairs%20with%20OBD-II.md)
 
+## 02 Fuel Delivery and Injection
+
+- [2.1 Fuel Delivery and Injection Fundamentals](02%20Fuel%20Delivery%20and%20Injection/2.1%20Fuel%20Delivery%20and%20Injection%20Fundamentals.md)
+
 ---
 
 **BDFHYK Technical Department**
