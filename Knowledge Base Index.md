@@ -21,6 +21,7 @@ Follow the chapters in sequence, from basic operation to vehicle-specific diagno
 ## 02 Fuel Delivery and Injection
 
 - [2.1 Fuel Delivery and Injection Fundamentals](02%20Fuel%20Delivery%20and%20Injection/2.1%20Fuel%20Delivery%20and%20Injection%20Fundamentals.md)
+- [2.2 Fuel Pressure and Pump Diagnosis](02%20Fuel%20Delivery%20and%20Injection/2.2%20Fuel%20Pressure%20and%20Pump%20Diagnosis.md)
 
 ---
 
